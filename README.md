@@ -20,7 +20,8 @@ A project-driven Data Science curriculum: Python → NumPy → Statistics → pa
 ## Structure
 - 01_python, 02_numpy, 03_statistics, 04_pandas, 05_visualization, 06_sql
 - 07_machine_learning, 08_time_series, 09_nlp, 10_deep_learning, 11_explainable_ai
-- projects/ contains five end-to-end projects.
+- `projects/` contains five end-to-end projects.
+- `data/` contains dataset acquisition, organization, preparation, and governance instructions. See [data/README.md](data/README.md).
 
 ## Setup
 Python 3.10–3.12 recommended.
